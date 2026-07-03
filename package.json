@@ -1,0 +1,14 @@
+{
+  "name": "hierarchical-planning-compiler",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Manifest-driven orchestration system that builds complete products from a PRD via councils of Claude sub-agents, with tiered model routing for cost/capability optimization.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jonklinger02/hierarchical-planning-compiler.git"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.1"
+  }
+}
